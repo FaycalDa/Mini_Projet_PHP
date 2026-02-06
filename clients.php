@@ -1,14 +1,12 @@
 <?php
     declare(strict_types=1);
 
-    require_once __DIR__ . '/src/auth.php';
+    require_once __DIR__ . '/src/auth.php';  
     requireLogin();
-
     require_once __DIR__ . '/src/database.php';
 
     $pdo = getPdo(); 
-    $bdd_clients = $pdo->query("SELECT id, nom, email, telephone FROM clients ORDER BY id ASC"); //On récupére les clients présents dans la bdd hotel_name, table client.
-
+    $bdd_clients = $pdo->query("SELECT id, nom, email, telephone FROM clients ORDER BY id ASC"); 
     $clients = $bdd_clients->fetchAll();
 ?>
 

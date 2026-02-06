@@ -36,8 +36,8 @@
             $error = "Email invalide";
         }
         else{
-            $maj = $pdo->prepare("UPDATE clients SET nom = :name, email = :email, telephone = :phone WHERE id = :id");
-            $maj->execute([':name' => $name,':email' => $email,':phone' => $phone !== '' ? $phone : null, ':id' => $id]);
+            $maj = $pdo->prepare("UPDATE clients SET nom = :names, email = :email, telephone = :phone WHERE id = :id");
+            $maj->execute([':names' => $name,':email' => $email,':phone' => $phone !== '' ? $phone : null, ':id' => $id]);
 
             header('Location: clients.php');
             exit;

@@ -43,7 +43,7 @@
     <p><a href="clients.php"> Retour a la liste de clients</a></p>
 
     <?php if($error): ?>
-        <p> style="color:red;"><?= htmlspecialchars($error) ?></p>
+        <p><?= htmlspecialchars($error) ?></p>
     <?php endif; ?>
 
     <form method="post">
